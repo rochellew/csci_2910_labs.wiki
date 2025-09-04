@@ -159,7 +159,7 @@ if __name__ == "__main__":
 
 ### Submission Requirements
 * Python script file(s) (`.py`)
-* Data file of movies (`movies.py`)
+* Data file of movies (`movies.csv`)
 * At least one JSON output file per export
 
 ### Tips 
