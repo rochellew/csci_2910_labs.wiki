@@ -109,7 +109,7 @@ The following structures are using the data from the top 15 movies of all time (
 ### 4. Interactive Menu (25 points)
 Create a console menu that allows users to perform the following tasks. Note that these will use the data analytics functions from section 2.
 
-1. Display ratings by genre
+1. Display average ratings by genre
 2. Export five top-rated movies to JSON file (`top_rated.json`)
 3. Export movies by genre to JSON file (`movies_by_genre.json`)
 4. Export director filmography to JSON file (`director_filmography.json`)
