@@ -10,7 +10,7 @@ each team's home, away, and overall win-loss record, and print a
 color-coded standings table sorted from best record to worst.
 
 > [!NOTE]
-> Starter code: `mlb_standings_starter.py`. Fill in the `TODO` comments.
+> Starter code: `mlb_standings_starter.py`. You can copy/download that file [here](https://github.com/rochellew/csci_2910_labs/blob/main/mlb_standings_starter.py). Fill in the `TODO` comments based onteh instructions below..
 
 ## The MLB Stats API
 
