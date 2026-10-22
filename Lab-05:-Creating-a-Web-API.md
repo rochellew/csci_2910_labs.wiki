@@ -1,4 +1,4 @@
-# Lab 05: Building a REST API with FastAPI
+# Lab 05: Creating a Web API
 
 ## Objective
 
