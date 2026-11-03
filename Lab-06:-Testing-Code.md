@@ -451,7 +451,7 @@ And your tests should not have changed the real database. Start the server, visi
 
 ## Submission
 
-Commit and push your code to a public GitHub repository and submit the link 
+Commit and push your code to a public GitHub repository and submit the link to the Lab 6 drop box on D2L by the specified due date.
 
 > [!TIP]
 > Add `.venv`, `.pytest_cache` and `__pycache__` to a file named `.gitignore` before pushing to your repository.
